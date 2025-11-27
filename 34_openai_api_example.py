@@ -1,0 +1,1 @@
+print('Place your OPENAI_API_KEY as an environment variable and use the official client to call APIs')
